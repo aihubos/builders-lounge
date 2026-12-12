@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "2026-12-12-ai",
+      "date": "2026-12-12",
+      "edition": "ai",
+      "title": "2026-12-12 카드뉴스",
+      "summary": "",
+      "author": "키라쨩 & 픽셀쨩",
+      "sourceUrl": "https://aihubos.github.io/kira-chan/2026-12-12/",
+      "sourceLabel": "카드뉴스 원문",
+      "cards": [
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/2026-12-12_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_01.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/2026-12-12_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_02.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/2026-12-12_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_03.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/2026-12-12_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_04.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/2026-12-12_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_05.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/2026-12-12_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_06.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/2026-12-12_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_07.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/2026-12-12_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_08.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/2026-12-12_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_09.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/2026-12-12_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_10.png"
+      ]
+    },
+    {
+      "id": "2026-12-12-economy",
+      "date": "2026-12-12",
+      "edition": "economy",
+      "title": "2026-12-12 경제·시사 카드뉴스",
+      "summary": "",
+      "author": "키라쨩 & 픽셀쨩",
+      "sourceUrl": "https://aihubos.github.io/kira-chan/2026-12-12/economy/",
+      "sourceLabel": "카드뉴스 원문",
+      "cards": [
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/economy/2026-12-12_%EA%B2%BD%EC%A0%9C%EC%8B%9C%EC%82%AC_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_01.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/economy/2026-12-12_%EA%B2%BD%EC%A0%9C%EC%8B%9C%EC%82%AC_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_02.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/economy/2026-12-12_%EA%B2%BD%EC%A0%9C%EC%8B%9C%EC%82%AC_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_03.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/economy/2026-12-12_%EA%B2%BD%EC%A0%9C%EC%8B%9C%EC%82%AC_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_04.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/economy/2026-12-12_%EA%B2%BD%EC%A0%9C%EC%8B%9C%EC%82%AC_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_05.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/economy/2026-12-12_%EA%B2%BD%EC%A0%9C%EC%8B%9C%EC%82%AC_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_06.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/economy/2026-12-12_%EA%B2%BD%EC%A0%9C%EC%8B%9C%EC%82%AC_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_07.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/economy/2026-12-12_%EA%B2%BD%EC%A0%9C%EC%8B%9C%EC%82%AC_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_08.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/economy/2026-12-12_%EA%B2%BD%EC%A0%9C%EC%8B%9C%EC%82%AC_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_09.png",
+        "https://aihubos.github.io/kira-chan/assets/2026-12-12/economy/2026-12-12_%EA%B2%BD%EC%A0%9C%EC%8B%9C%EC%82%AC_%EC%B9%B4%EB%93%9C%EB%89%B4%EC%8A%A4_10.png"
+      ]
+    },
+    {
       "id": "2026-12-11-ai",
       "date": "2026-12-11",
       "edition": "ai",
